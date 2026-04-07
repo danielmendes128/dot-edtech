@@ -1,0 +1,21 @@
+#highlight-section {
+  display: flex;
+  justify-content: center;
+}
+
+.highlight-card {
+  width: min(100%, 49rem);
+  margin-inline: auto;
+  min-height: 15rem;
+  padding: 2rem;
+  border-radius: 0.5rem;
+  background-color: #1a1a1a;
+}
+
+.highlight-card__copy {
+  color: #ffffff;
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 1.828125rem;
+  letter-spacing: 0;
+}

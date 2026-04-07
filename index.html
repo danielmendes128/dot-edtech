@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EdTech</title>
+    <meta
+      name="description"
+      content="Base estrutural da landing page do teste tecnico de frontend."
+    />
+    <link rel="stylesheet" href="./dist/app.min.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Pular para o conteudo principal</a>
+
+    <header class="site-header" aria-hidden="true"></header>
+
+    <main id="main-content" class="site-main" tabindex="-1">
+      <section id="hero-section" class="hero-section" data-section="hero">
+        <div class="content-container hero-section__inner">
+          <div class="hero-section__content">
+            <span class="hero-section__marker" aria-hidden="true"></span>
+            <h1 class="hero-section__title">
+              Lorem ipsum
+              <br />
+              dolor, sit <span>amet</span>
+            </h1>
+            <p class="hero-section__description">
+              It is a long established fact that a reader will be distracted by
+              the readable content of a page when looking at its layout.
+            </p>
+            <button class="hero-section__cta" type="button">
+              <span>Lorem Ipsum</span>
+              <img
+                class="hero-section__cta-icon"
+                src="./assets/icons/hero-cta-arrow.svg"
+                alt=""
+                width="14"
+                height="14"
+                aria-hidden="true"
+              />
+            </button>
+          </div>
+
+          <div class="hero-section__media">
+            <img
+              class="hero-section__image"
+              src="./assets/images/hero-dashboard-illustration.svg"
+              alt="Ilustracao de um dashboard com grafico em destaque."
+              width="560"
+              height="436"
+              loading="eager"
+            />
+          </div>
+        </div>
+      </section>
+
+      <div class="middle-sections">
+        <section
+          id="video-image-section"
+          class="feature-video-section"
+          data-section="video-image"
+        >
+          <div class="section-heading">
+            <h2 class="section-title">
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit
+            </h2>
+            <p class="section-copy section-copy--lg">
+              It is a long established fact that a reader will be distracted by
+              the readable content of a page when looking at its layout.
+            </p>
+          </div>
+
+          <div
+            class="video-player feature-video-section__player"
+            data-video-player
+            data-embed-url="https://www.youtube.com/embed/XsnZgaj7lLw?si=z_Q3ep-cdhNqcX3T"
+            data-video-title="Video da secao de destaque"
+          >
+            <button
+              class="video-player__trigger"
+              type="button"
+              aria-label="Reproduzir vídeo"
+            >
+              <img
+                class="video-player__poster"
+                src="./assets/images/video-placeholder.png"
+                alt="Preview de um video exibido em um monitor."
+                width="1554"
+                height="924"
+                loading="lazy"
+              />
+              <img
+                class="video-player__play"
+                src="./assets/images/feature-video-play-button.png"
+                alt=""
+                width="88"
+                height="88"
+                aria-hidden="true"
+              />
+            </button>
+            <div class="video-player__frame" aria-hidden="true"></div>
+          </div>
+
+          <div class="feature-side-card">
+            <img
+              class="feature-side-card__image"
+              src="./assets/images/feature-side-image.jpg"
+              alt="Imagem de uma onda do mar."
+              width="964"
+              height="398"
+              loading="lazy"
+            />
+
+            <div class="feature-side-card__content">
+              <p class="section-copy section-copy--md">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                Impedit voluptatum voluptatibus aperiam cum quasi repudiandae
+                nostrum, sed amet quam maiores eum consectetur ipsa dolores quis
+                ducimus, iusto dicta consequuntur facere!
+              </p>
+              <p class="section-copy section-copy--md">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Molestiae, quia! Cumque ipsum harum fuga perferendis autem
+                incidunt dolorem voluptatum illo, quis explicabo. Possimus
+                repudiandae dolore architecto, hic dolorum ab.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="slider-section" data-section="slider" aria-label="Galeria de imagens">
+          <div class="image-slider-card" data-image-slider>
+            <div class="swiper image-slider-card__swiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <img
+                    class="image-slider-card__image"
+                    src="https://picsum.photos/seed/forest-road/1200/560"
+                    alt="Estrada cercada por arvores altas."
+                    width="1200"
+                    height="560"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="swiper-slide">
+                  <img
+                    class="image-slider-card__image"
+                    src="https://picsum.photos/seed/mountain-lake/1200/560"
+                    alt="Paisagem com lago e montanhas."
+                    width="1200"
+                    height="560"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="swiper-slide">
+                  <img
+                    class="image-slider-card__image"
+                    src="https://picsum.photos/seed/coastline-view/1200/560"
+                    alt="Vista costeira com vegetacao e mar."
+                    width="1200"
+                    height="560"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="image-slider-card__controls" role="group" aria-label="Controles do slider">
+              <button
+                class="image-slider-card__nav image-slider-card__nav--prev"
+                type="button"
+                aria-label="Slide anterior"
+              >
+                <img
+                  class="image-slider-card__nav-icon"
+                  src="./assets/icons/slider-arrow.svg"
+                  alt=""
+                  width="5"
+                  height="7"
+                  aria-hidden="true"
+                />
+              </button>
+
+              <div
+                class="image-slider-card__pagination"
+                role="group"
+                aria-label="Paginação do slider"
+              ></div>
+
+              <button
+                class="image-slider-card__nav image-slider-card__nav--next"
+                type="button"
+                aria-label="Próximo slide"
+              >
+                <img
+                  class="image-slider-card__nav-icon"
+                  src="./assets/icons/slider-arrow.svg"
+                  alt=""
+                  width="5"
+                  height="7"
+                  aria-hidden="true"
+                />
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section id="highlight-section" data-section="highlight" aria-label="Destaque">
+          <div class="highlight-card">
+            <p class="highlight-card__copy">
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Labore
+              nihil corporis suscipit soluta dolorem id consectetur, tenetur
+              nesciunt ducimus maiores sequi veritatis nostrum, esse eaque
+              delectus ea laboriosam repellendus! Ipsum nobis, mollitia facilis
+              praesentium cupiditate quidem eaque itaque nulla ab obcaecati
+              sapiente sequi porro, totam, non molestias excepturi explicabo
+              adipisci deleniti architecto animi!
+            </p>
+          </div>
+        </section>
+
+        <section
+          id="interactive-cards-section"
+          class="interactive-cards-section"
+          data-section="interactive-cards"
+          aria-label="Cards interativos"
+        >
+          <div class="interactive-cards" data-interactive-cards>
+            <div class="swiper interactive-cards__swiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <article
+                    class="interactive-card"
+                    data-interactive-card
+                    data-card-index="0"
+                    data-expanded="true"
+                  >
+                    <div class="interactive-card__face interactive-card__face--closed" hidden>
+                      <span class="interactive-card__mark-frame" aria-hidden="true">
+                        <img
+                          class="interactive-card__mark"
+                          src="./assets/icons/interactive-card-question-mark.svg"
+                          alt=""
+                          width="26"
+                          height="48"
+                        />
+                      </span>
+
+                      <button
+                        class="interactive-card__button interactive-card__button--open"
+                        type="button"
+                        data-card-toggle="open"
+                        aria-expanded="true"
+                      >
+                        Abrir
+                      </button>
+                    </div>
+
+                    <div class="interactive-card__face interactive-card__face--open">
+                      <p class="interactive-card__copy">
+                        1. Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Saepe excepturi, dolores perspiciatis commodi eum dolore
+                        nesciunt tempore similique at quas.
+                      </p>
+
+                      <button
+                        class="interactive-card__button interactive-card__button--close"
+                        type="button"
+                        data-card-toggle="close"
+                        aria-expanded="true"
+                      >
+                        Fechar
+                      </button>
+                    </div>
+                  </article>
+                </div>
+
+                <div class="swiper-slide">
+                  <article
+                    class="interactive-card"
+                    data-interactive-card
+                    data-card-index="1"
+                    data-expanded="false"
+                  >
+                    <div class="interactive-card__face interactive-card__face--closed">
+                      <span class="interactive-card__mark-frame" aria-hidden="true">
+                        <img
+                          class="interactive-card__mark"
+                          src="./assets/icons/interactive-card-question-mark.svg"
+                          alt=""
+                          width="26"
+                          height="48"
+                        />
+                      </span>
+
+                      <button
+                        class="interactive-card__button interactive-card__button--open"
+                        type="button"
+                        data-card-toggle="open"
+                        aria-expanded="false"
+                      >
+                        Abrir
+                      </button>
+                    </div>
+
+                    <div class="interactive-card__face interactive-card__face--open" hidden>
+                      <p class="interactive-card__copy">
+                        2. Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Saepe excepturi, dolores perspiciatis commodi eum dolore
+                        nesciunt tempore similique at quas.
+                      </p>
+
+                      <button
+                        class="interactive-card__button interactive-card__button--close"
+                        type="button"
+                        data-card-toggle="close"
+                        aria-expanded="true"
+                      >
+                        Fechar
+                      </button>
+                    </div>
+                  </article>
+                </div>
+
+                <div class="swiper-slide">
+                  <article
+                    class="interactive-card"
+                    data-interactive-card
+                    data-card-index="2"
+                    data-expanded="false"
+                  >
+                    <div class="interactive-card__face interactive-card__face--closed">
+                      <span class="interactive-card__mark-frame" aria-hidden="true">
+                        <img
+                          class="interactive-card__mark"
+                          src="./assets/icons/interactive-card-question-mark.svg"
+                          alt=""
+                          width="26"
+                          height="48"
+                        />
+                      </span>
+
+                      <button
+                        class="interactive-card__button interactive-card__button--open"
+                        type="button"
+                        data-card-toggle="open"
+                        aria-expanded="false"
+                      >
+                        Abrir
+                      </button>
+                    </div>
+
+                    <div class="interactive-card__face interactive-card__face--open" hidden>
+                      <p class="interactive-card__copy">
+                        3. Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Saepe excepturi, dolores perspiciatis commodi eum dolore
+                        nesciunt tempore similique at quas.
+                      </p>
+
+                      <button
+                        class="interactive-card__button interactive-card__button--close"
+                        type="button"
+                        data-card-toggle="close"
+                        aria-expanded="true"
+                      >
+                        Fechar
+                      </button>
+                    </div>
+                  </article>
+                </div>
+
+                <div class="swiper-slide">
+                  <article
+                    class="interactive-card"
+                    data-interactive-card
+                    data-card-index="3"
+                    data-expanded="false"
+                  >
+                    <div class="interactive-card__face interactive-card__face--closed">
+                      <span class="interactive-card__mark-frame" aria-hidden="true">
+                        <img
+                          class="interactive-card__mark"
+                          src="./assets/icons/interactive-card-question-mark.svg"
+                          alt=""
+                          width="26"
+                          height="48"
+                        />
+                      </span>
+
+                      <button
+                        class="interactive-card__button interactive-card__button--open"
+                        type="button"
+                        data-card-toggle="open"
+                        aria-expanded="false"
+                      >
+                        Abrir
+                      </button>
+                    </div>
+
+                    <div class="interactive-card__face interactive-card__face--open" hidden>
+                      <p class="interactive-card__copy">
+                        4. Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Saepe excepturi, dolores perspiciatis commodi eum dolore
+                        nesciunt tempore similique at quas.
+                      </p>
+
+                      <button
+                        class="interactive-card__button interactive-card__button--close"
+                        type="button"
+                        data-card-toggle="close"
+                        aria-expanded="true"
+                      >
+                        Fechar
+                      </button>
+                    </div>
+                  </article>
+                </div>
+
+                <div class="swiper-slide">
+                  <article
+                    class="interactive-card"
+                    data-interactive-card
+                    data-card-index="4"
+                    data-expanded="false"
+                  >
+                    <div class="interactive-card__face interactive-card__face--closed">
+                      <span class="interactive-card__mark-frame" aria-hidden="true">
+                        <img
+                          class="interactive-card__mark"
+                          src="./assets/icons/interactive-card-question-mark.svg"
+                          alt=""
+                          width="26"
+                          height="48"
+                        />
+                      </span>
+
+                      <button
+                        class="interactive-card__button interactive-card__button--open"
+                        type="button"
+                        data-card-toggle="open"
+                        aria-expanded="false"
+                      >
+                        Abrir
+                      </button>
+                    </div>
+
+                    <div class="interactive-card__face interactive-card__face--open" hidden>
+                      <p class="interactive-card__copy">
+                        5. Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Saepe excepturi, dolores perspiciatis commodi eum dolore
+                        nesciunt tempore similique at quas.
+                      </p>
+
+                      <button
+                        class="interactive-card__button interactive-card__button--close"
+                        type="button"
+                        data-card-toggle="close"
+                        aria-expanded="true"
+                      >
+                        Fechar
+                      </button>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="interactive-cards__controls"
+              role="group"
+              aria-label="Controles do carrossel de cards"
+            >
+              <button
+                class="interactive-cards__nav interactive-cards__nav--prev"
+                type="button"
+                aria-label="Card anterior"
+              >
+                <img
+                  class="interactive-cards__nav-icon"
+                  src="./assets/icons/slider-arrow.svg"
+                  alt=""
+                  width="5"
+                  height="7"
+                  aria-hidden="true"
+                />
+              </button>
+
+              <div
+                class="interactive-cards__pagination"
+                role="group"
+                aria-label="Paginação do carrossel de cards"
+              ></div>
+
+              <button
+                class="interactive-cards__nav interactive-cards__nav--next"
+                type="button"
+                aria-label="Próximo card"
+              >
+                <img
+                  class="interactive-cards__nav-icon"
+                  src="./assets/icons/slider-arrow.svg"
+                  alt=""
+                  width="5"
+                  height="7"
+                  aria-hidden="true"
+                />
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section id="audio-section" class="audio-section" data-section="audio">
+          <div class="audio-section__intro">
+            <h2 class="section-title">
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit
+            </h2>
+            <p class="section-copy section-copy--lg">
+              It is a long established fact that a reader will be distracted by
+              the readable content of a page when looking at its layout.
+            </p>
+          </div>
+
+          <div class="audio-player" data-audio-player>
+            <audio class="audio-player__media" preload="metadata">
+              <source src="./assets/media/audio-demo.wav" type="audio/wav" />
+            </audio>
+
+            <button
+              class="audio-player__button audio-player__button--play"
+              type="button"
+              data-audio-toggle
+              aria-label="Reproduzir áudio"
+              aria-pressed="false"
+            >
+              <span class="audio-player__play-icon audio-player__play-icon--play" aria-hidden="true">
+                <img
+                  class="audio-player__icon audio-player__icon--play"
+                  src="./assets/icons/audio-play-icon.svg"
+                  alt=""
+                  width="13"
+                  height="15"
+                />
+              </span>
+              <span class="audio-player__play-icon audio-player__play-icon--pause" aria-hidden="true"></span>
+            </button>
+
+            <label class="audio-player__progress-wrap">
+              <span class="visually-hidden">Progresso do áudio</span>
+              <input
+                id="audio-progress"
+                class="audio-player__range audio-player__range--progress"
+                type="range"
+                min="0"
+                max="18"
+                step="0.1"
+                value="0"
+                data-audio-progress
+              />
+            </label>
+
+            <output class="audio-player__time" for="audio-progress" data-audio-time>00:18</output>
+
+            <div class="audio-player__volume-group">
+              <button
+                class="audio-player__button audio-player__button--icon"
+                type="button"
+                data-audio-mute
+                aria-label="Silenciar áudio"
+                aria-pressed="false"
+              >
+                <img
+                  class="audio-player__icon"
+                  src="./assets/icons/audio-volume-icon.svg"
+                  alt=""
+                  width="19"
+                  height="18"
+                  aria-hidden="true"
+                />
+              </button>
+
+              <label class="audio-player__volume-wrap">
+                <span class="visually-hidden">Volume</span>
+                <input
+                  id="audio-volume"
+                  class="audio-player__range audio-player__range--volume"
+                  type="range"
+                  min="0"
+                  max="1"
+                  step="0.01"
+                  value="0.8"
+                  data-audio-volume
+                />
+              </label>
+            </div>
+
+            <div class="audio-player__settings">
+              <button
+                class="audio-player__button audio-player__button--icon"
+                type="button"
+                data-audio-settings
+                aria-label="Configurações de reprodução"
+                aria-controls="audio-speed-menu"
+                aria-expanded="false"
+              >
+                <img
+                  class="audio-player__icon"
+                  src="./assets/icons/audio-settings-icon.svg"
+                  alt=""
+                  width="18"
+                  height="18"
+                  aria-hidden="true"
+                />
+              </button>
+
+              <div
+                id="audio-speed-menu"
+                class="audio-player__menu"
+                role="group"
+                aria-label="Velocidade de reprodução"
+                data-audio-menu
+                hidden
+              >
+                <button
+                  class="audio-player__menu-item"
+                  type="button"
+                  data-audio-rate="0.75"
+                  aria-pressed="false"
+                >
+                  0.75x
+                </button>
+                <button
+                  class="audio-player__menu-item"
+                  type="button"
+                  data-audio-rate="1"
+                  data-active="true"
+                  aria-pressed="true"
+                >
+                  1x
+                </button>
+                <button
+                  class="audio-player__menu-item"
+                  type="button"
+                  data-audio-rate="1.25"
+                  aria-pressed="false"
+                >
+                  1.25x
+                </button>
+                <button
+                  class="audio-player__menu-item"
+                  type="button"
+                  data-audio-rate="1.5"
+                  aria-pressed="false"
+                >
+                  1.5x
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section
+          id="discursive-activity-section"
+          class="discursive-activity"
+          data-section="discursive-activity"
+          data-discursive-activity
+        >
+          <div class="discursive-activity__card">
+            <div class="discursive-activity__header">
+              <span class="discursive-activity__icon-frame" aria-hidden="true">
+                <img
+                  class="discursive-activity__icon"
+                  src="./assets/icons/discursive-activity-icon.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                />
+              </span>
+
+              <div class="discursive-activity__heading">
+                <h2 class="discursive-activity__title">Atividade discursiva</h2>
+                <p class="discursive-activity__description">
+                  It is a long established fact that a reader will be distracted by
+                  the readable content of a page when looking at its layout.
+                </p>
+              </div>
+            </div>
+
+            <form class="discursive-activity__form" data-discursive-form>
+              <label class="visually-hidden" for="discursive-answer">
+                Digite sua resposta
+              </label>
+              <textarea
+                id="discursive-answer"
+                class="discursive-activity__textarea"
+                name="discursive-answer"
+                placeholder="Digite sua resposta aqui..."
+                data-discursive-answer
+                rows="6"
+              ></textarea>
+
+              <div class="discursive-activity__actions">
+                <button
+                  class="discursive-activity__button discursive-activity__button--answer"
+                  type="submit"
+                  data-discursive-submit
+                  disabled
+                >
+                  Responder
+                </button>
+                <button
+                  class="discursive-activity__button discursive-activity__button--edit"
+                  type="button"
+                  data-discursive-edit
+                  disabled
+                >
+                  Alterar
+                </button>
+              </div>
+            </form>
+
+            <aside
+              class="discursive-activity__feedback"
+              data-discursive-feedback
+              hidden
+              role="status"
+              aria-live="polite"
+            >
+              <div class="discursive-activity__feedback-content">
+                <strong class="discursive-activity__feedback-title">É isso aí!</strong>
+                <p class="discursive-activity__feedback-copy">
+                  Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                  Pariatur commodi odio maiores accusamus aspernatur consequatur
+                  ipsam dignissimos magnam hic, velit est perferendis explicabo
+                  aperiam ratione veritatis labore.
+                </p>
+              </div>
+              <button
+                class="discursive-activity__feedback-close"
+                type="button"
+                data-discursive-feedback-close
+                aria-label="Fechar feedback"
+              >
+                ×
+              </button>
+            </aside>
+          </div>
+        </section>
+
+        <section
+          id="objective-activity-section"
+          class="objective-activity"
+          data-section="objective-activity"
+          data-objective-activity
+        >
+          <div class="objective-activity__card">
+            <div class="objective-activity__header">
+              <span class="objective-activity__icon-frame" aria-hidden="true">
+                <img
+                  class="objective-activity__icon"
+                  src="./assets/icons/objective-activity-icon.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                />
+              </span>
+
+              <div class="objective-activity__heading">
+                <h2 class="objective-activity__title">Atividade Objetiva</h2>
+                <p class="objective-activity__description">
+                  It is a long established fact that a reader will be distracted by
+                  the readable content of a page.
+                </p>
+              </div>
+            </div>
+
+            <form class="objective-activity__form" data-objective-form>
+              <fieldset class="objective-activity__fieldset">
+                <legend class="visually-hidden">Escolha uma alternativa</legend>
+
+                <label class="objective-activity__option" data-objective-option>
+                  <input
+                    class="objective-activity__checkbox"
+                    type="checkbox"
+                    name="objective-answer"
+                    value="a"
+                    data-objective-input
+                  />
+                  <span class="objective-activity__checkbox-mark" aria-hidden="true"></span>
+                  <span class="objective-activity__option-text">
+                    A) Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                  </span>
+                </label>
+
+                <label class="objective-activity__option" data-objective-option>
+                  <input
+                    class="objective-activity__checkbox"
+                    type="checkbox"
+                    name="objective-answer"
+                    value="b"
+                    data-objective-input
+                  />
+                  <span class="objective-activity__checkbox-mark" aria-hidden="true"></span>
+                  <span class="objective-activity__option-text">
+                    B) Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                  </span>
+                </label>
+
+                <label class="objective-activity__option" data-objective-option>
+                  <input
+                    class="objective-activity__checkbox"
+                    type="checkbox"
+                    name="objective-answer"
+                    value="c"
+                    data-objective-input
+                  />
+                  <span class="objective-activity__checkbox-mark" aria-hidden="true"></span>
+                  <span class="objective-activity__option-text">
+                    C) Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                  </span>
+                </label>
+
+                <label class="objective-activity__option" data-objective-option>
+                  <input
+                    class="objective-activity__checkbox"
+                    type="checkbox"
+                    name="objective-answer"
+                    value="d"
+                    data-objective-input
+                  />
+                  <span class="objective-activity__checkbox-mark" aria-hidden="true"></span>
+                  <span class="objective-activity__option-text">
+                    D) Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                  </span>
+                </label>
+              </fieldset>
+
+              <div class="objective-activity__actions">
+                <button
+                  class="objective-activity__button objective-activity__button--answer"
+                  type="submit"
+                  data-objective-submit
+                  disabled
+                >
+                  Responder
+                </button>
+                <button
+                  class="objective-activity__button objective-activity__button--edit"
+                  type="button"
+                  data-objective-edit
+                  disabled
+                >
+                  Alterar
+                </button>
+              </div>
+            </form>
+
+            <aside
+              class="objective-activity__feedback"
+              data-objective-feedback
+              data-feedback-variant="error"
+              hidden
+              role="status"
+              aria-live="polite"
+            >
+              <div class="objective-activity__feedback-content">
+                <strong class="objective-activity__feedback-title" data-objective-feedback-title>
+                  Tente novamente!
+                </strong>
+                <p class="objective-activity__feedback-copy" data-objective-feedback-copy>
+                  Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                  Pariatur commodi odio maiores accusamus aspernatur consequatur
+                  ipsam dignissimos magnam hic, velit est perferendis explicabo
+                  aperiam ratione veritatis labore.
+                </p>
+              </div>
+              <button
+                class="objective-activity__feedback-close"
+                type="button"
+                data-objective-feedback-close
+                aria-label="Fechar feedback"
+              >
+                ×
+              </button>
+            </aside>
+          </div>
+        </section>
+
+        <section id="faq-section" class="faq-section" data-section="faq">
+          <header class="faq-section__header">
+            <h2 class="faq-section__title">Perguntas frequentes</h2>
+            <p class="faq-section__description">
+              Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+            </p>
+          </header>
+
+          <div class="faq-accordion" data-accordion>
+            <details class="faq-accordion__item">
+              <summary class="faq-accordion__summary">
+                <span class="faq-accordion__title">
+                  Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                </span>
+                <span class="faq-accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-accordion__content">
+                <p>
+                  It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-accordion__item">
+              <summary class="faq-accordion__summary">
+                <span class="faq-accordion__title">
+                  Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                </span>
+                <span class="faq-accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-accordion__content">
+                <p>
+                  It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English.                
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-accordion__item">
+              <summary class="faq-accordion__summary">
+                <span class="faq-accordion__title">
+                  Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                </span>
+                <span class="faq-accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-accordion__content">
+                <p>
+                  It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-accordion__item">
+              <summary class="faq-accordion__summary">
+                <span class="faq-accordion__title">
+                  Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                </span>
+                <span class="faq-accordion__icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-accordion__content">
+                <p>
+                  It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English.
+                </p>
+              </div>
+            </details>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__container content-container">
+        <img
+          class="site-footer__logo"
+          src="./assets/images/footer-logo.png"
+          alt="DOT Digital Group"
+          width="137"
+          height="45"
+          loading="lazy"
+        />
+        <p class="site-footer__copyright">
+          &copy; <span data-current-year></span> DOT Digital Group. Todos os direitos reservados.
+        </p>
+      </div>
+    </footer>
+
+    <script src="./dist/app.min.js" defer></script>
+  </body>
+</html>

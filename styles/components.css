@@ -1,0 +1,45 @@
+.section-heading {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.section-title {
+  color: #171d0c;
+  font-size: 3rem;
+  font-weight: 900;
+  line-height: 3rem;
+  letter-spacing: -0.075rem;
+}
+
+.section-copy {
+  color: #5c6b48;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.section-copy--lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}
+
+.section-copy--md {
+  font-size: 1rem;
+  line-height: 1.625rem;
+}
+
+.section-copy--sm {
+  font-size: 0.875rem;
+  line-height: 1.5rem;
+}
+
+@media (min-width: 48rem) {
+  .section-heading {
+    gap: 1rem;
+  }
+
+  .section-title {
+    font-size: 3rem;
+    line-height: 3rem;
+    letter-spacing: -0.075rem;
+  }
+}
